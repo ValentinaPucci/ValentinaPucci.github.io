@@ -579,3 +579,87 @@ html {
 .skills-title + .skills {
   margin-top: 10px;
 }
+
+
+
+/* ── EXPERIENCE CARDS + PRODUCT VISUALS (append to style.css) ── */
+
+.tl-item.exp {
+  background: #FFFFFF;
+  border: 0.5px solid #D3D1C7;
+  border-radius: 12px;
+  padding: 18px 20px 20px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.tl-item.exp:hover {
+  border-color: #C0DD97;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+}
+
+.tl-item.exp::before {
+  top: 25px;
+  box-shadow: 0 0 0 4px #FAF8F4;   /* ring that "cuts" the timeline line */
+}
+
+.tl-badge {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  color: #3B6D11;
+  background: #EAF3DE;
+  border: 0.5px solid #C0DD97;
+  padding: 1px 8px;
+  border-radius: 999px;
+  margin-left: 8px;
+  vertical-align: 2px;
+}
+
+.exp-visuals {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.exp-fig {
+  margin: 0;
+  width: 168px;
+}
+
+.exp-fig img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 0.5px solid #C0DD97;
+  background: #EAF3DE;
+  transition: transform 0.2s ease;
+}
+
+.exp-fig:hover img {
+  transform: translateY(-2px);
+}
+
+.exp-fig figcaption {
+  font-size: 12px;
+  color: #5F5E5A;
+  margin-top: 7px;
+  line-height: 1.4;
+}
+
+.exp-tags {
+  margin-top: 16px;
+}
+
+@media (max-width: 600px) {
+  .tl-item.exp { padding: 16px; }
+  .exp-fig { width: calc(50% - 7px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tl-item.exp,
+  .exp-fig img { transition: none; }
+  .exp-fig:hover img { transform: none; }
+}
