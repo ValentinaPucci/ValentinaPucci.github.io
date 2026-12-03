@@ -631,10 +631,10 @@ html {
   display: block;
   width: 100%;
   aspect-ratio: 3 / 2;
-  object-fit: cover;
+  object-fit: contain;   /* show the whole picture, never crop */
   border-radius: 8px;
-  border: 0.5px solid #C0DD97;
-  background: #EAF3DE;
+  border: 0.5px solid #D3D1C7;
+  background: #FFFFFF;   /* white bars fill any leftover space */
   transition: transform 0.2s ease;
 }
 
